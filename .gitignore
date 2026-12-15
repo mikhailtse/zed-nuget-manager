@@ -1,0 +1,47 @@
+# Dependencies (none today, but npm/pnpm/yarn may create them)
+node_modules/
+.pnpm-store/
+.yarn/
+
+# Logs and debug output
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Packed releases
+*.tgz
+
+# Environment and secrets
+.env
+.env.*
+
+# Backups (e.g. from scripts/install-zed.js) and temp files
+*.bak
+*.tmp
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.idea/
+.vscode/
+.zed/
+*.code-workspace
+
+# Local Claude Code state
+.claude/worktrees/
+.claude/settings.local.json
+
+# .NET build output, in case test solutions are created in the repo
+bin/Debug/
+bin/Release/
+obj/

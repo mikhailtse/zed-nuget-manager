@@ -1,0 +1,13 @@
+{
+  "name": "zed-nuget-manager",
+  "version": "0.1.0",
+  "description": "NuGet package manager for .NET solutions, launched from Zed",
+  "type": "module",
+  "bin": { "zed-nuget": "bin/zed-nuget.js" },
+  "scripts": {
+    "start": "node bin/zed-nuget.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
